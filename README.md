@@ -22,8 +22,6 @@ Python, pandas, TextBlob, WordCloud, Matplotlib, Jupyter Notebook
 pip install pandas textblob wordcloud matplotlib seaborn openpyxl jupyter
 jupyter notebook "Sentiment Analysis.ipynb"
 ```
-Keep `Sentiment_Analysis .csv` in the same folder as the notebook.
-
 ## Output
 - `Sentiment_Analysis_Ankit.xlsx`: reviews with sentiment labels
 - Word cloud of the most common words in negative reviews
